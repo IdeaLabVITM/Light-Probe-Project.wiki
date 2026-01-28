@@ -3,8 +3,10 @@ You might be wondering what a Light Probe is. Then you are at the right place. T
 ##  What is a Light Probe?
 The light probe is designed to serve as an educational aid for visually impaired students, enabling them to conduct scientific experiments independently. The device employs an astable multivibrator circuit, which generates a square wave signal whose frequency can be modulated by a variable resistor. And since we are interested in light intensities, we used a Light Dependent Resistor (LDR) as the variable resistor. The device generates tones of different frequencies as the incident light intensity changes. It can be used in experiments where the light intensities change due to variations in material properties, such as transparency or refractive index, as well as obstructions in the light path.<br>
 ![IMG_20251122_111247071](https://github.com/user-attachments/assets/cf6666d3-69c0-4004-900b-56956ef54b37)
-
-https://youtube.com/shorts/2hrWliOwJ5k 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2hrWliOwJ5k 
+" target="_blank"><img src="http://img.youtube.com/vi/2hrWliOwJ5k /0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+ 
 ## What can it do?
 It can help the user get a sense of direction of the light source and get a qualitative estimate of the light intensity. 
 ##  How does it know how much light is out there?
