@@ -20,3 +20,12 @@ _NOTE: In this circuit, we used an extra resistor to connect the base of a trans
 
 <img width="436" height="547" alt="image" src="https://github.com/user-attachments/assets/4cab40fb-6c7e-4a35-9a87-704cd29f1956" />
 
+### Step 4: Solder it on a perfboard.
+Once you are satisfied with the circuit's performance on the breadboard, make the connections permanent by soldering them to a perfboard.
+<img width="578" height="447" alt="image" src="https://github.com/user-attachments/assets/19ad29ff-548d-4489-942c-300993ae29df" />
+
+### Step 5: Assemble the Light Probe.
+Get an enclosure that can house the circuit, a 9V battery (or 2 AA batteries and their holder), a slide switch and a metal or plastic tube in which the LDR can be placed. 
+<img width="283" height="436" alt="image" src="https://github.com/user-attachments/assets/27cfe153-d8c8-4f94-8ec7-05e589d435b8" />
+
+
