@@ -29,4 +29,12 @@ Get an enclosure that can house the circuit, a 9V battery (or 2 AA batteries and
 
 <img width="283" height="436" alt="image" src="https://github.com/user-attachments/assets/27cfe153-d8c8-4f94-8ec7-05e589d435b8" />
 
+# 555 IC-based Light Probe
+### Step 1: Get the following materials:  <br>
+a breadboard, 555 IC, two 103 capacitors, a buzzer or a low-power speaker (8 Ohms, 2 W), jumper cables, a 10 KOhms resistor, an LDR, and two AA batteries and a holder or a 9V battery <br>
+### Step 2: Check the circuit diagram. <br>
+<img width="399" height="311" alt="image" src="https://github.com/user-attachments/assets/21407f23-edc4-46e8-9838-c5bc6065e27e" />
+
+ 
+
 
