@@ -4,7 +4,7 @@ The light probe is designed to serve as an educational aid for visually impaired
 ![IMG_20251122_111247071](https://github.com/user-attachments/assets/cf6666d3-69c0-4004-900b-56956ef54b37)
 <br>
 <br>
-Click on the image below to see the Light Probe in action. <br> <br> 
+### Click on the image below to see the Light Probe in action. <br> <br> 
 [![Pendulum Experiment](https://github.com/IdeaLabVITM/Light-Probe-Project/blob/main/Pendulum_experiment_screenshot.png)](http://www.youtube.com/watch?feature=player_embedded&v=2hrWliOwJ5k )
 
 
