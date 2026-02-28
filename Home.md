@@ -4,10 +4,10 @@ The light probe is designed to serve as an educational aid for visually impaired
 ![IMG_20251122_111247071](https://github.com/user-attachments/assets/cf6666d3-69c0-4004-900b-56956ef54b37)
 <br>
 <br>
-Click on the image below to see the Light Probe in action.
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=2hrWliOwJ5k 
-" target="_blank"><img src="http://img.youtube.com/vi/2hrWliOwJ5k/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="1200" height="900" border="10" /></a>
+Click on the image below to see the Light Probe in action. <br> <br> 
+[![Pendulum Experiment](https://github.com/IdeaLabVITM/Light-Probe-Project/blob/main/Pendulum_experiment_screenshot.png)](http://www.youtube.com/watch?feature=player_embedded&v=2hrWliOwJ5k )
+
+
  
 ## What can it do?
 It can help the user get a sense of direction of the light source and get a qualitative estimate of the light intensity. 
